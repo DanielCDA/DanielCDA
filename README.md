@@ -87,10 +87,6 @@ I'm always interested in meeting people, sharing knowledge and exploring opportu
 &#x20; \</a>
 \</p>
 
-\<p align="center">
-&#x20; \<i>"Great software is built one line of code at a time."\</i>
-\</p>
+\<p align="center">   \<i>"Great software is built one line of code at a time."\</i> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:007CF0,100:00DFD8\&height=100\&section=footer)" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:007CF0,100:00DFD8\&height=100\&section=footer)" /> \</p>
