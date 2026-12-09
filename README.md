@@ -37,7 +37,7 @@ I enjoy understanding how things work, developing software solutions and continu
 ## 🛠️ Technologies & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,git,github,linux,vscode" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=c,java,python,git,github,linux,vscode" alt="Technologies and tools" />
 </p>
 
 ---
