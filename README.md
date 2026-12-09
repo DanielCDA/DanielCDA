@@ -1,23 +1,27 @@
-# 👨🏽‍💻 Daniel Delgado
+# Daniel Delgado
 
-### Software Developer in Progress | 42 Luanda 🇦🇴
+### Software Developer | Computer Science Student @ 42 Luanda 🇦🇴
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+I)'m+Daniel+Delgado;Student+at+42+Luanda;Building+%7C+Learning+%7C+Innovating" alt="Typing SVG" /> \</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Software+Development;Problem+Solving;Building+with+C+and+Java;Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Software+Development;Problem+Solving;Building+with+C+and+Java;Learning+Every+Day)" alt="Typing SVG" /> \</p>
+
+\<p align="center">   \<a href="[https://github.com/DanielCDA](https://github.com/DanielCDA)">     \<img src="[https://img.shields.io/badge/GitHub-DanielCDA-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-DanielCDA-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/daniel-agostinho-95478a201/](https://www.linkedin.com/in/daniel-agostinho-95478a201/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm Daniel Delgado, a Computer Science and Software Development enthusiast currently studying at **42 Luanda**.
+Hello! I'm **Daniel Delgado**, a Computer Science student at **42 Luanda**, Angola, passionate about software engineering, technology and problem-solving.
 
-I'm passionate about technology, problem-solving and building solutions through code.
+I enjoy understanding how things work, developing software solutions and continuously improving my programming skills.
 
-- 🎓 Student at 42 Luanda
-- 💻 Currently advancing through the 42 curriculum — Rank 02
-- 🌱 Learning C, Java and software development
-- ⚙️ Exploring Git, Linux, Spring Boot and Apache Kafka
-- 🧠 Interested in algorithms, backend development and distributed systems
-- 🤝 Open to learning, collaboration and open-source projects
+- 🎓 Computer Science student at 42 Luanda.
+- 💻 Developing programming and software engineering skills.
+- 🌱 Currently working with C and Java.
+- ⚙️ Exploring backend development and distributed systems.
+- 🧠 Interested in algorithms, software architecture and technology.
+- 🤝 Open to collaboration, networking and open-source projects.
+
+**My philosophy:** Learn, Build, Improve and Share.
 
 ---
 
@@ -25,59 +29,68 @@ I'm passionate about technology, problem-solving and building solutions through 
 
 ### Programming Languages
 
-\<p>   \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=c,java](https://skillicons.dev/icons?i=c,java)" /> \</p>
 
-### Development Tools
+### Tools & Development Environment
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode](https://skillicons.dev/icons?i=git,github,linux,vscode)" /> \</p>
 
 ### Currently Exploring
 
-\<p>   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=spring,docker,kafka](https://skillicons.dev/icons?i=spring,docker,kafka)" /> \</p>
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
-| Project                                                        | Description                          | Technology |
-| -------------------------------------------------------------- | ------------------------------------ | ---------- |
-| [libft](https://github.com/DanielCDA/libft_42_Luanda)          | Custom C library developed for 42    | C          |
-| [ft_printf](https://github.com/DanielCDA/ft_printef_42_Luanda) | Implementation of printf             | C          |
-| [get_next_line](https://github.com/DanielCDA/get_next_line)    | Reading files line by line           | C          |
-| Rank 02                                                        | Exercises and programming challenges | C          |
+Here are some of my projects and practical learning experiences:
+
+| Project                                                        | Description                      | Language |
+| -------------------------------------------------------------- | -------------------------------- | -------- |
+| [libft](https://github.com/DanielCDA/libft_42_Luanda)          | Custom C library developed at 42 | C        |
+| [ft_printf](https://github.com/DanielCDA/ft_printef_42_Luanda) | Implementation of printf         | C        |
+| [get_next_line](https://github.com/DanielCDA/get_next_line)    | Reading files line by line       | C        |
+
+More projects and experiments are available in my repositories.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=DanielCDA&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=DanielCDA\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DanielCDA&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DanielCDA\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=DanielCDA&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=DanielCDA\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DanielCDA&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DanielCDA\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=DanielCDA&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DanielCDA\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=DanielCDA&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DanielCDA\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## 🎯 My Goals
+## 🎯 Current Focus
 
-- [ ] Complete Rank 02 at 42 Luanda.
-- [ ] Improve my problem-solving skills.
-- [ ] Build real-world software projects.
-- [ ] Contribute to open-source projects.
-- [ ] Collaborate with other developers.
-- [ ] Continue exploring backend engineering.
+- Strengthening my programming fundamentals.
+- Improving problem-solving and algorithmic thinking.
+- Building practical software development projects.
+- Exploring backend engineering.
+- Learning software architecture and scalable systems.
+- Collaborating with other developers.
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://github.com/DanielCDA](https://github.com/DanielCDA)">     \<img src="[https://img.shields.io/badge/GitHub-DanielCDA-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-DanielCDA-181717?style=for-the-badge\&logo=github)"/>   \</a> \</p>
+I'm always interested in meeting people, sharing knowledge and exploring opportunities in technology.
 
----
+\<p align="center">
+&#x20; \<a href="[https://github.com/DanielCDA](https://github.com/DanielCDA)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/daniel-agostinho-95478a201/](https://www.linkedin.com/in/daniel-agostinho-95478a201/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<strong>Building my future, one line of code at a time. 💻\</strong> \</p>
+\<p align="center">
+&#x20; \<i>"Great software is built one line of code at a time."\</i>
+\</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:007CF0,100:00DFD8\&height=100\&section=footer)"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:007CF0,100:00DFD8\&height=100\&section=footer)" />
+\</p>
